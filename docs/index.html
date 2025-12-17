@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to GitHub Pages</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --text: #24292f;
+      --accent: #0969da;
+      --card: #ffffff;
+      --border: #d0d7de;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --text: #e6edf3;
+        --accent: #58a6ff;
+        --card: #161b22;
+        --border: #30363d;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 20% 20%, rgba(9, 105, 218, 0.08), transparent 30%),
+                  radial-gradient(circle at 80% 0%, rgba(255, 171, 0, 0.08), transparent 28%),
+                  var(--bg);
+      color: var(--text);
+      padding: 2.5rem 1rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: var(--text);
+    }
+
+    h1 span {
+      display: inline-flex;
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(9, 105, 218, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      padding-left: 1.1rem;
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    li {
+      line-height: 1.6;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.95rem;
+      padding: 0.45rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(9, 105, 218, 0.12);
+      color: var(--accent);
+      margin-bottom: 1rem;
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .cards {
+      display: grid;
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      background: linear-gradient(145deg, rgba(9, 105, 218, 0.04), transparent);
+    }
+
+    code {
+      background: rgba(99, 110, 123, 0.1);
+      padding: 0.15rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><span>GH</span>GitHub Pages is live</h1>
+    <div class="pill">Branch: <strong>main</strong> · Folder: <strong>docs/</strong></div>
+    <p>This repository is configured to serve static content from the <code>docs/</code> folder using GitHub Pages. You can replace this file with your own site or expand it into a larger documentation hub.</p>
+
+    <div class="cards">
+      <div class="card">
+        <strong>Next steps</strong>
+        <ul>
+          <li>Edit <code>docs/index.html</code> to customize your landing page.</li>
+          <li>Add CSS, JavaScript, or assets in the same folder; they will be published automatically.</li>
+          <li>Use the repository’s <em>Settings → Pages</em> tab to confirm the deployment status.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Visibility reminder</strong>
+        <p>Pages sites from private repositories are publicly accessible unless your organization has Private Pages enabled. Consider protecting sensitive content with an alternative hosting option.</p>
+      </div>
+    </div>
+
+    <p>If GitHub Pages is configured for this repository, your site will be available at the Pages URL shown in the deployment logs. Happy shipping!</p>
+  </main>
+</body>
+</html>
