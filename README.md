@@ -19,5 +19,3 @@ Then visit http://localhost:8000.
 1. Push changes to the `main` branch.
 2. The **Deploy static content to Pages** workflow builds and deploys the `docs/` folder automatically.
 3. Check the workflow run for the published Pages URL.
-
-> Note: GitHub Pages sites from private repositories are public unless your organization has Private Pages enabled. Use a different host if you need authentication.
